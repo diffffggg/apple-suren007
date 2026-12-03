@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "Apple Suren — оригинальная техника Apple" },
+    { "path": "/admin", "title": "Панель управления — Apple Suren" }
+  ]
+}

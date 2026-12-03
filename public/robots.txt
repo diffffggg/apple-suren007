@@ -1,0 +1,8 @@
+# Apple Suren — canonical origin. Replace applesuren.manus.space if a custom domain is connected.
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /manus-routes.json
+Disallow: /__manus__/
+
+Sitemap: https://applesuren.manus.space/sitemap.xml
